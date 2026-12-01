@@ -1,7 +1,7 @@
 /* Ruth: offline support.
    Always tries the internet first, so updates show up on their own;
    falls back to the saved copy when offline. */
-var CACHE = 'ruth-v10';
+var CACHE = 'ruth-v11';
 var FILES = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-180.png'];
 
 self.addEventListener('install', function (e) {
